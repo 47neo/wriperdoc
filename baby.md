@@ -1,17 +1,10 @@
 
-## Summary
-- Attack path in 3 lines:
-
-
 ## Lessons learned
 - LDAP is great for looking (phone book for AD)
 - SMB file and resource sharing, authentication to domain - login proves if a credential is valid - logon against the DC when nxc smb authenticates
 - nxe ldap users could omit accounts! LDAPsearch can hide users!
 - almost overlooked `STATUS_PASSWORD_MUST_CHANGE` which is a valuable information - google how to exploit or change password, respectively!
-## Credentials and loot
-(user, password, hash, key, flag: where I found each)
-
-
+- ntsd.dit, SYSTEM, SECURITY correlation with NTLM hashes
 
 ## 1. Reconnaissance
 ### Nmap full port scan
